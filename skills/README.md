@@ -1,0 +1,29 @@
+# Imported agent skills
+
+Copied skill folders retain their companion files. Repository licenses are included where present.
+
+## Source repositories
+- [rea](https://github.com/morluto/rea): 7 skills
+- [ponytail](https://github.com/DietrichGebert/ponytail): 7 skills
+- [anthropic-skills](https://github.com/anthropics/skills): 20 skills
+- [taste-skill](https://github.com/Leonxlnx/taste-skill): 1 skills
+- [paperclip](https://github.com/paperclipai/paperclip): 78 skills
+- [open-design](https://github.com/nexu-io/open-design): 415 skills
+- [archify](https://github.com/tt-a1i/archify): 6 skills
+- [hyperframes](https://github.com/heygen-com/hyperframes): 22 skills
+- [career-ops](https://github.com/career-ops-hq/career-ops): 1 skills
+- [last30days-skill](https://github.com/mvanhorn/last30days-skill): 1 skills
+- [diagram-design](https://github.com/cathrynlavery/diagram-design): 1 skills
+- [awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills): 864 skills
+- [humanizer](https://github.com/blader/humanizer): 1 skills
+- [marketingskills](https://github.com/coreyhaines31/marketingskills): 53 skills
+- [emilkowalski-skills](https://github.com/emilkowalski/skills): 22 skills
+- [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills): 177 skills
+- [awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code): 0 skills
+- [gstack](https://github.com/garrytan/gstack): 74 skills
+- [impeccable](https://github.com/pbakaus/impeccable): 2 skills
+- [addyosmani-agent-skills](https://github.com/addyosmani/agent-skills): 26 skills
+
+Project copies are grouped under this directory by source repository. Local copies are under ~/.agents/skills with source-prefixed names.
+
+The agent-skills topic page is a discovery listing with tens of thousands of repositories; this bundle includes its first featured skill repositories (gstack, impeccable, and addyosmani/agent-skills). See manifest.json for source commit IDs.
