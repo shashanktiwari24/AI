@@ -45,3 +45,19 @@ The agent-skills topic page is a discovery listing with tens of thousands of rep
 - [ruvnet-agentic-flow](ruvnet-agentic-flow/SOURCE.md) — 48 skills
 - [ruvnet-ruvnet](ruvnet-ruvnet/SOURCE.md) — 4 skills
 - [ruvnet-ruvector](ruvnet-ruvector/SOURCE.md) — 40 skills
+
+## Browser Use
+
+[Browser Use skills](browser-use-upstream/SOURCE.md) — 6 skills.
+
+## Additional skill sources
+
+- [agentmemory](agentmemory/SOURCE.md) — 20 skills
+- [diagram-design-current](diagram-design-current/SOURCE.md) — 1 skills
+- [anthropic-cybersecurity-skills](anthropic-cybersecurity-skills/SOURCE.md) — 818 skills
+- [openviking](openviking/SOURCE.md) — 42 skills
+- [scientific-general-current](scientific-general-current/SOURCE.md) — 27 skills
+
+## Skill Plan
+
+[Index of the 30 projects](skill-plan/README.md)

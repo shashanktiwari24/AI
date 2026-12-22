@@ -1,0 +1,242 @@
+[
+  {
+    "category": 1,
+    "name": "Superpowers",
+    "directory": "superpowers",
+    "repository": "https://github.com/obra/superpowers",
+    "revision": "522986dabe61efd8bee711a6ffe30df679cf6195",
+    "use": "Planning, debugging and test driven development"
+  },
+  {
+    "category": 1,
+    "name": "Matt Pocock Skills",
+    "directory": "mattpocock-skills",
+    "repository": "https://github.com/mattpocock/skills",
+    "revision": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+    "use": "Engineering reviews, architecture and debugging"
+  },
+  {
+    "category": 1,
+    "name": "ECC",
+    "directory": "ecc",
+    "repository": "https://github.com/affaan-m/ecc",
+    "revision": "40de59afeb0e345d880c9847ee7e4abaf77a918e",
+    "use": "Agent workflows for engineering and operations"
+  },
+  {
+    "category": 1,
+    "name": "Karpathy Skills",
+    "directory": "andrej-karpathy-skills",
+    "repository": "https://github.com/multica-ai/andrej-karpathy-skills",
+    "revision": "2c606141936f1eeef17fa3043a72095b4765b9c2",
+    "use": "Coding guidelines for focused changes"
+  },
+  {
+    "category": 1,
+    "name": "Ponytail",
+    "directory": "ponytail-current",
+    "repository": "https://github.com/DietrichGebert/ponytail",
+    "revision": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+    "use": "Simpler implementations and code reviews"
+  },
+  {
+    "category": 1,
+    "name": "Agent Skills",
+    "directory": "addyosmani-agent-skills",
+    "repository": "https://github.com/addyosmani/agent-skills",
+    "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+    "use": "Software development lifecycle practices"
+  },
+  {
+    "category": 2,
+    "name": "Graphify",
+    "directory": "graphify",
+    "repository": "https://github.com/Graphify-Labs/graphify",
+    "revision": "2229fd5871a460d383406b889fe3ba1f7108a418",
+    "use": "Knowledge graphs for code and documents"
+  },
+  {
+    "category": 2,
+    "name": "Agent Reach",
+    "directory": "agent-reach",
+    "repository": "https://github.com/Panniantong/Agent-Reach",
+    "revision": "aa2aaa64a20200087d14527c0c9c08c230847227",
+    "use": "Research across online platforms"
+  },
+  {
+    "category": 2,
+    "name": "Understand Anything",
+    "directory": "understand-anything",
+    "repository": "https://github.com/KnowifyLab/Understand-Anything",
+    "revision": "92b209661b7a0f327938312ca20a90a0dc4b14c5",
+    "use": "Interactive codebase knowledge graphs"
+  },
+  {
+    "category": 2,
+    "name": "Last 30 Days",
+    "directory": "last30days-skill",
+    "repository": "https://github.com/mvanhorn/last30days-skill",
+    "revision": "3c8e96b510eff2d42de2b87468ea3210670a10b9",
+    "use": "Recent research with source links"
+  },
+  {
+    "category": 2,
+    "name": "Career Ops",
+    "directory": "career-ops",
+    "repository": "https://github.com/career-ops-hq/career-ops",
+    "revision": "ad88021b95313070513e179554fa8e0a3506b46c",
+    "use": "Job search and application tracking"
+  },
+  {
+    "category": 2,
+    "name": "Rea",
+    "directory": "rea",
+    "repository": "https://github.com/morluto/rea",
+    "revision": "6e48a42cb12727b59e3d6f3ad180a8ca508f77f3",
+    "use": "Evidence based software investigation"
+  },
+  {
+    "category": 3,
+    "name": "gstack",
+    "directory": "gstack",
+    "repository": "https://github.com/garrytan/gstack",
+    "revision": "dcd1627d952db2312b8102c971fa62ad8815a705",
+    "use": "Engineering roles and release workflows"
+  },
+  {
+    "category": 3,
+    "name": "Caveman",
+    "directory": "caveman",
+    "repository": "https://github.com/JuliusBrussee/caveman",
+    "revision": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+    "use": "Concise responses and code workflows"
+  },
+  {
+    "category": 3,
+    "name": "Claude Mem",
+    "directory": "claude-mem",
+    "repository": "https://github.com/thedotmack/claude-mem",
+    "revision": "6091875d4241e6096e217d619fd4bfee5b870e7c",
+    "use": "Persistent context across agent sessions"
+  },
+  {
+    "category": 3,
+    "name": "Headroom",
+    "directory": "headroom",
+    "repository": "https://github.com/headroomlabs-ai/headroom",
+    "revision": "3a9f05c40b597b9e1769a499b3edd3f863aa6041",
+    "use": "Context compression for agent inputs"
+  },
+  {
+    "category": 3,
+    "name": "GSD",
+    "directory": "gsd-core",
+    "repository": "https://github.com/open-gsd/gsd-core",
+    "revision": "83604648bcfb09ff72c706d214ba37ced47e0df9",
+    "use": "Specification and milestone workflows"
+  },
+  {
+    "category": 3,
+    "name": "BMAD Method",
+    "directory": "bmad-method",
+    "repository": "https://github.com/bmad-code-org/BMAD-METHOD",
+    "revision": "466d3822ba28eeff215d08a52500b2aa4df06cf3",
+    "use": "Agile planning and specialist roles"
+  },
+  {
+    "category": 4,
+    "name": "UI UX Pro Max",
+    "directory": "ui-ux-pro-max-skill",
+    "repository": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "revision": "08bf7cb659675b8a5a7957904bc36315f0f798fe",
+    "use": "Interface design guidance and palettes"
+  },
+  {
+    "category": 4,
+    "name": "Taste",
+    "directory": "taste-skill",
+    "repository": "https://github.com/Leonxlnx/taste-skill",
+    "revision": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
+    "use": "Visual direction for interfaces"
+  },
+  {
+    "category": 4,
+    "name": "Archify",
+    "directory": "archify",
+    "repository": "https://github.com/tt-a1i/archify",
+    "revision": "e49d268e89f10970039b2e14975a2da39720fa73",
+    "use": "Interactive technical diagrams"
+  },
+  {
+    "category": 4,
+    "name": "Impeccable",
+    "directory": "impeccable-current",
+    "repository": "https://github.com/pbakaus/impeccable",
+    "revision": "863e10a921be9122f24ed11539c09cc093e3e1b6",
+    "use": "Interface critique and refinement"
+  },
+  {
+    "category": 4,
+    "name": "PPT Master",
+    "directory": "ppt-master",
+    "repository": "https://github.com/hugohe3/ppt-master",
+    "revision": "9b53ddce7a1ddbe30048522488bb605718b216f2",
+    "use": "Editable presentation generation"
+  },
+  {
+    "category": 4,
+    "name": "Diagram Design",
+    "directory": "diagram-design-current",
+    "repository": "https://github.com/cathrynlavery/diagram-design",
+    "revision": "70eafe3b5ab4637a3a6fb6a18b5dc1d4f961c3bc",
+    "use": "Editorial diagrams in HTML"
+  },
+  {
+    "category": 5,
+    "name": "Anthropic Skills",
+    "directory": "anthropic-skills",
+    "repository": "https://github.com/anthropics/skills",
+    "revision": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "use": "Document and general agent skills"
+  },
+  {
+    "category": 5,
+    "name": "OpenMontage",
+    "directory": "openmontage",
+    "repository": "https://github.com/OpenMontageInc/OpenMontage",
+    "revision": "4daa0566053be270ee6109dee0b0c940bcce7301",
+    "use": "Video production workflows"
+  },
+  {
+    "category": 5,
+    "name": "HyperFrames",
+    "directory": "hyperframes",
+    "repository": "https://github.com/heygen-com/hyperframes",
+    "revision": "e3e72ab82beafad2f3e13ddec8f21c92c142d9f7",
+    "use": "HTML based video composition"
+  },
+  {
+    "category": 5,
+    "name": "Humanizer",
+    "directory": "humanizer",
+    "repository": "https://github.com/blader/humanizer",
+    "revision": "a32f24407364c74c812b43c15926d638bee1e072",
+    "use": "Editing repetitive writing patterns"
+  },
+  {
+    "category": 5,
+    "name": "I Have ADHD",
+    "directory": "i-have-adhd",
+    "repository": "https://github.com/ayghri/i-have-adhd",
+    "revision": "658a9d0ff51e087300d864d8fa3569426337f997",
+    "use": "Structured and actionable responses"
+  },
+  {
+    "category": 5,
+    "name": "Marketing Skills",
+    "directory": "marketingskills",
+    "repository": "https://github.com/coreyhaines31/marketingskills",
+    "revision": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+    "use": "Marketing and conversion workflows"
+  }
+]
